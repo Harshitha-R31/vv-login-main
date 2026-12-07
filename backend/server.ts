@@ -25,7 +25,7 @@ try {
   await mongoose.connect(mongoUri);
   console.log("Connected to MongoDB Atlas");
   app.listen(port, () => {
-    console.log(`VV Login API is running at http://localhost:${port}`);
+    console.log(`VV Login API is running at http://harshithaharsh.duckdns.org:${port}`);
   });
 } catch (error) {
   const message = error instanceof Error ? error.message : String(error);
